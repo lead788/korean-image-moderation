@@ -1,0 +1,53 @@
+{
+  "name": "korean-image-moderation",
+  "version": "1.0.0",
+  "description": "이미지의 선정적 콘텐츠 여부를 탐지하고 두 이미지의 유사도를 비교하는 Node.js 라이브러리 | Detect NSFW content in images and compare similarity between two images.",
+  "keywords": [
+    "korean",
+    "korea",
+    "nsfw-detection",
+    "image-moderation",
+    "image-similarity",
+    "유해이미지탐지",
+    "선정성탐지",
+    "이미지유사도",
+    "콘텐츠필터링",
+    "이미지검수",
+    "중복이미지",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/nsfw_detection?utm_source=npm&utm_medium=lib&utm_campaign=korean-image-moderation",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-image-moderation.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-image-moderation/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
